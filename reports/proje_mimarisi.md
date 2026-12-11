@@ -66,8 +66,8 @@ film-tmdb-ml/
 ├── notebooks/
 │   ├── 01_eda.ipynb                   # [TAMAMLANDI] Veri keşfi, eksik/0/aykırı değer ve sızıntı analizi
 │   ├── 02_siniflandirma.ipynb         # [TAMAMLANDI] Görev 1: Sınıflandırma (Baseline + LR + RF + ANN)
-│   ├── 03_regresyon.ipynb             # [SIRADAKİ]   Görev 2: Regresyon (vote_average tahmini)
-│   └── 04_kumeleme.ipynb              # [SIRADAKİ]   Görev 3: Kümeleme (hedefsiz, Elbow & Silhouette)
+│   ├── 03_regresyon.ipynb             # [TAMAMLANDI] Görev 2: Regresyon (vote_average tahmini)
+│   └── 04_kumeleme.ipynb              # [TAMAMLANDI] Görev 3: Kümeleme (hedefsiz, Elbow & Silhouette)
 └── reports/
     ├── proje_mimarisi.md              # Bu mimari ve yol haritası belgesi
     ├── el_yazisi_rapor_notlari.md     # El yazısı rapora aktarılacak tüm metrikler ve tablolar
@@ -117,7 +117,7 @@ film-tmdb-ml/
   3. **Model 2:** `RandomForestClassifier(class_weight="balanced")` (`n_estimators`, `max_depth`, `min_samples_leaf` araması)
   4. **Model 3 (ANN):** `MLPClassifier(early_stopping=True)` — mimari `(64,)`, `(128, 64)`, `(64, 32)`, aktivasyon `relu`/`tanh`, `alpha` `1e-4`/`1e-2` denemeleri.
 * **Değerlendirme:** 5-katlı `StratifiedKFold`, Accuracy, Precision (macro), Recall (macro), Macro F1, Confusion Matrix (`clf_confusion_matrix.png`) ve `Model | CV | Eğitim | Test | Yorum` tablosu.
-* **Özet Sonuç:** CV'de en iyi Macro F1 **Random Forest** (`0.3433`, Test Macro F1 `0.3465`, ancak overfitting var); en yüksek Test Accuracy ve en dengeli genelleme **ANN (`MLPClassifier (128, 64)`)** (`0.3832`).
+* **Özet Sonuç:** CV'de en iyi Macro F1 **Random Forest (`max_depth=10, min_samples_leaf=5`)** (`0.3349`, Test Macro F1 `0.3356` — derinlik kısıtı ile overfitting azaltıldı); en yüksek Test Accuracy ve en dengeli genelleme **ANN (`MLPClassifier (128, 64)`)** (`0.3832`).
 
 ### Aşama 3 — Görev 2: Regresyon (`03_regresyon.ipynb`) — *Sıradaki Adım*
 * **Hedef:** `vote_average` (`vote_count >= 10` → 4.392 film).
@@ -141,9 +141,9 @@ film-tmdb-ml/
 - [x] Açık (Public) GitHub reposu açıldı: `film-tmdb-ml`
 - [x] `01_eda.ipynb` tamamlandı ve grafikleri üretildi
 - [x] `02_siniflandirma.ipynb` tamamlandı (Baseline + LR + RF + ANN)
-- [ ] `03_regresyon.ipynb` oluşturulup çalıştırılacak
-- [ ] `04_kumeleme.ipynb` oluşturulup çalıştırılacak
-- [ ] `README.md` tüm final tabloları ve özetlerle güncellenip GitHub'a push edilecek
+- [x] `03_regresyon.ipynb` oluşturulup çalıştırılacak
+- [x] `04_kumeleme.ipynb` oluşturulup çalıştırılacak
+- [x] `README.md` tüm final tabloları ve özetlerle güncellenip GitHub'a push edilecek
 - [ ] Notebook'ların Google Colab'da hatasız çalıştığı son kez doğrulanacak
 - [ ] El yazısı rapor yazılacak (ilk sayfa öğrenci/teslim/veri bilgileri, veri tanıma, 3 görev, sızıntı & deney tasarımı, kendi cümlelerinle sonuç, en sonda GitHub linki; **tüm sayfalar sıralı numaralı**)
 - [ ] CamScanner ile taranıp **`OgrenciNo_Ad_Soyad_ML_F26.pdf`** adıyla (Türkçe karakter ve boşluksuz) Teams'e yüklenecek + asıl kâğıtlar elden teslim edilecek

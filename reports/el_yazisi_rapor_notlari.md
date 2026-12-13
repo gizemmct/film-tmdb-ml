@@ -59,7 +59,7 @@
 - **Kümelerin film özellikleri açısından yorumu:**
   - **Küme 0 — Klasik & Uzun Dönem Yapımları (627 film):** Ort. yıl `1979.7`, en uzun süre (`123.9 dk`), ort. bütçe `\$18.2M`, ort. hasılat `\$84.2M`, popülerlik `21.5`, en yüksek anahtar kelime sayısı (`10.4`). *(Örn: The Godfather, Forrest Gump, The Shawshank Redemption)*
   - **Küme 1 — Modern Yüksek Bütçeli Ana Akım / Gişe Filmleri (2.726 film):** Ort. yıl `2006.4`, en yüksek bütçe (`\$45.1M`, medyan `\$30M`) ve hasılat (`\$125.0M`), en yüksek popülerlik (`30.6`), en çok yapım şirketi (`3.63`). *(Örn: Interstellar, Deadpool, Guardians of the Galaxy, Minions)*
-  - **Küme 2 — Düşük Bütçeli / Bağımsız / Niş Yapımlar (1.450 film):** Ort. yıl `2004.9`, çok düşük bütçe (`\$3.5M`, medyan `\$0`) ve hasılat (`\$1.0M`), en düşük popülerlik (`4.3`), en kısa süre (`99.3 dk`). *(Örn: I Origins, The Man from Earth, The Others)*
+  - **Küme 2 — Bütçe/Hasılat Bilgisi Eksik Olan ve Düşük Bütçeli Filmler (1.450 film):** Ort. yıl `2004.9`, bütçesi `0` girilen oran `%66.8`, hasılatı `0` girilen oran `%85.9`, bütçesi girilmiş 481 filmin medyan bütçesi `\$5.0M`, en düşük popülerlik (`4.3`), en kısa süre (`99.3 dk`). *(Örn: I Origins, The Man from Earth, The Others)*
 
 ## 7. Genel Değerlendirme ve GitHub Linki
 - **Kendi cümlelerinle genel sonuç (taslak fikirler — kendi ifadelerinle el yazısına aktar):**

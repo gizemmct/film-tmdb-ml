@@ -39,7 +39,7 @@ pip install -r requirements.txt
 Ardından `data/raw/tmdb_5000_movies.csv` dosyasını yerleştirip `notebooks/` altındaki dosyaları sırayla çalıştırabilirsiniz.
 
 ### Google Colab
-Notebook'lar standart kütüphaneler (`pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`) ile hazırlanmıştır. Yerelde CSV bulunmazsa veriyi doğrudan bu GitHub reposundan otomatik olarak okur; bu sayede Google Colab'da dosya yüklemeden **Run All** ile çalıştırılabilir.
+Notebook'lar standart kütüphaneler (`pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`) ile hazırlanmıştır. Yerelde CSV bulunmazsa veriyi doğrudan bu GitHub reposundan otomatik olarak okur. Sonuçların birebir tekrarlanabilmesi için her notebook'un ilk hücresinde `scikit-learn==1.7.2` sürüm kontrolü bulunur; Colab'da farklı sürüm kuruluysa ilk hücre `1.7.2`'yi kurar, ardından çalışma zamanını yeniden başlatıp (Restart Runtime) **Run All** ile çalıştırabilirsiniz.
 
 ## Özet Sonuçlar
 
@@ -60,6 +60,6 @@ Notebook'lar standart kütüphaneler (`pandas`, `numpy`, `scikit-learn`, `matplo
 | **Gradient Boosting (`lr=0.03, d=4, n=300`)** | **0.6904** | 0.4356 / 0.5635 / 0.6033 | **0.5040 / 0.6582 / 0.4486 / %8.56** |
 
 ### 3. Kümeleme (Hedefler Hariç, Ölçeklenmiş K-Means, $k=3$, Silhouette = `0.2828`)
-* **Küme 0 (627 film):** Klasik & Uzun Dönem Yapımları (ort. yıl `1979.7`, süre `123.9 dk`, hasılat `\$84.2M`)
-* **Küme 1 (2.726 film):** Modern Yüksek Bütçeli Gişe Filmleri (ort. yıl `2006.4`, bütçe `\$45.1M`, hasılat `\$125.0M`, popülerlik `30.6`)
-* **Küme 2 (1.450 film):** Düşük Bütçeli / Bağımsız / Niş Yapımlar (ort. yıl `2004.9`, bütçe `\$3.5M`, popülerlik `4.3`, süre `99.3 dk`)
+* **Küme 0 (627 film):** Eski / Klasik ve Uzun Filmler (ort. yıl `1980`, süre `124 dk`, ort. bütçe `\$18.2M`, ort. hasılat `\$84.2M`)
+* **Küme 1 (2.726 film):** Yeni Dönem, Büyük Bütçeli Ana Akım Filmler (ort. yıl `2006`, bütçe `\$45.1M`, hasılat `\$125.0M`, popülerlik `30.6`)
+* **Küme 2 (1.450 film):** Bütçe/Hasılat Bilgisi Eksik Olan ve Düşük Bütçeli Filmler (ort. yıl `2005`, bütçe `\$3.5M`, popülerlik `4.3`, süre `99 dk`; filmlerin `%66.8`'inde bütçe, `%85.9`'unda hasılat `0` girilmiş)

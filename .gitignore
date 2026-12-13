@@ -15,6 +15,10 @@ env/
 # Raw datasets (ignore large unused credits file; keep tmdb_5000_movies.csv for Colab compatibility)
 data/raw/tmdb_5000_credits.csv
 
+# Personal report drafts (kept local)
+reports/*.docx
+reports/rapor_taslagi.md
+
 # IDE / OS
 .vscode/
 .idea/
